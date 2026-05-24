@@ -1,4 +1,4 @@
-# Hi, I'm Sushmita Singh 👋
+# Hi, I'm Sushmita Singh 
 
 ### Full Stack Developer | MERN + AI
 
@@ -6,7 +6,7 @@ Building scalable web applications and AI-powered products using modern web tech
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 - Frontend: React.js, Next.js, Tailwind CSS
 - Backend: Node.js, Express.js
@@ -16,7 +16,7 @@ Building scalable web applications and AI-powered products using modern web tech
 
 ---
 
-## 📌 Current Focus
+##  Current Focus
 
 - Data Structures & Algorithms
 - Backend Development
@@ -32,6 +32,6 @@ Building scalable web applications and AI-powered products using modern web tech
 
 ---
 
-⭐ Consistently building real-world projects.
+ Consistently building real-world projects.
 
 ⭐ Building real-world projects consistently.
