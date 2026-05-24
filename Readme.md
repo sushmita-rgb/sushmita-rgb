@@ -1,21 +1,18 @@
 # Hi, I'm Sushmita Singh 👋
 
-## Full Stack Developer | MERN + AI
+### Full Stack Developer | MERN + AI
 
-Building scalable web applications using React, Node.js and AI tools.
+Building scalable web applications and AI-powered products using modern web technologies.
 
 ---
 
 ## 🚀 Tech Stack
 
-- JavaScript
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- Tailwind CSS
-- C++
-- Git & GitHub
+- Frontend: React.js, Next.js, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- Languages: JavaScript, C++
+- Tools: Git, GitHub, Postman, VS Code
 
 ---
 
@@ -24,15 +21,17 @@ Building scalable web applications using React, Node.js and AI tools.
 - Data Structures & Algorithms
 - Backend Development
 - AI Integrated Applications
-- Full Stack Projects
+- Production-Level Full Stack Projects
 
 ---
+
 ## 🌐 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/sushmita-singh-003011319/)
 - [Portfolio](https://sushmita-portfolio-five.vercel.app/)
-
+- [LinkedIn](https://www.linkedin.com/in/sushmita-singh-003011319/)
 
 ---
+
+⭐ Consistently building real-world projects.
 
 ⭐ Building real-world projects consistently.
