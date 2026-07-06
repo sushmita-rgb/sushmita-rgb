@@ -10,147 +10,37 @@
 
 ---
 
-##  About Me
+## 💻 Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,js,react,nextjs,nodejs,express,mongodb,tailwind,git,github,vscode,postman,vercel" />
+</p>
+
+---
+
+## Currently Building
+
+-  **HackMatch** — A platform connecting developers with hackathons, teammates, workshops, and tech communities.
+-  Exploring **System Design** & **Production-Grade Backend Development**
+-  Contributing to **Open Source**
+
+---
+
+## 🌐 Let's Connect
+
+- 🌍 Portfolio → https://sushmita-portfolio-five.vercel.app
+- 💼 LinkedIn → https://www.linkedin.com/in/sushmita-singh-003011319/
+- 🐦 X → https://x.com/sushhhhh29
+
+---
 
 ```cpp
-class Developer {
-public:
-    string name = "Sushmita Singh";
-    string role = "Full Stack Developer";
-
-    vector<string> interests = {
-        "Backend Engineering",
-        "System Design",
-        "Open Source",
-        "AI Applications",
-        "Problem Solving"
-    };
-
-    void currentFocus() {
-        build();
-        learn();
-        improve();
-        repeat();
-    }
-};
-```
-
-I'm passionate about transforming ideas into scalable digital products.
-
-I enjoy designing backend architectures, building modern web applications, exploring AI-powered solutions, and continuously improving my software engineering skills.
-
-Currently focused on **Data Structures & Algorithms, Backend Development, and System Design** while building real-world applications.
-
----
-
-#  Tech Stack
-
-
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" />
-</p>
-
----
-
-#  Currently Working On
-
-- 💻 Building **HackMatch**
-- 🤝 Contributing to Open Source
-- 🧠 Mastering DSA
-- 🏗️ Learning System Design
-- ⚡ Building Production Ready Applications
-
----
-
-
-#  Featured Projects
-
- **HackMatch**
-> Building an ecosystem where developers can discover hackathons, find teammates, collaborate, join workshops, and connect with the tech community.
-
- **CandIQ**
-> AI-powered content moderation platform with image and text moderation pipelines.
-
- **Portfolio Website**
-> Modern developer portfolio showcasing projects, skills, and achievements.
-
----
-
-# 💡 Philosophy
-
-```javascript
-const developer = {
-    dream: "Build products that matter.",
-    mindset: "Learn continuously.",
-    motivation: "One commit closer every day.",
-    success: () => {
-        while(true){
-            Learn();
-            Build();
-            Fail();
-            Improve();
-        }
-    }
+while (alive) {
+    learn();
+    build();
+    debug();
+    repeat();
 }
 ```
 
----
-
-# 🌐 Let's Connect
-
-<p align="center">
-
-<a href="https://sushmita-portfolio-five.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sushmita-singh-003011319/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://x.com/sushhhhh29">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-## while(alive)
-
-```cpp
-eat();
-sleep();
-code();
-debug();
-repeat();
-```
-
-### *"Every bug is just another problem waiting to be understood."*
-
- Building products, one commit at a time.
-
-</div>
+"Always learning. Always building."
