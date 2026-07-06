@@ -45,11 +45,7 @@ Currently focused on **Data Structures & Algorithms, Backend Development, and Sy
 
 #  Tech Stack
 
-### Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i="js,ts,sql" />
-</p>
 
 ### Frontend
 
