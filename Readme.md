@@ -10,7 +10,7 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 ```cpp
 class Developer {
@@ -43,12 +43,12 @@ Currently focused on **Data Structures & Algorithms, Backend Development, and Sy
 
 ---
 
-# ⚡ Tech Stack
+#  Tech Stack
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,python,sql" />
+<img src="https://skillicons.dev/icons?i="js,ts,sql" />
 </p>
 
 ### Frontend
@@ -66,18 +66,18 @@ Currently focused on **Data Structures & Algorithms, Backend Development, and Sy
 ### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" />
 </p>
 
 ---
 
-# 🚀 Currently Working On
+#  Currently Working On
 
 - 💻 Building **HackMatch**
 - 🤝 Contributing to Open Source
@@ -87,7 +87,7 @@ Currently focused on **Data Structures & Algorithms, Backend Development, and Sy
 
 ---
 
-# 📊 GitHub Analytics
+#  GitHub Analytics
 
 <p align="center">
 
@@ -105,15 +105,15 @@ Currently focused on **Data Structures & Algorithms, Backend Development, and Sy
 
 ---
 
-# 🏆 Featured Projects
+#  Featured Projects
 
-🚀 **HackMatch**
+ **HackMatch**
 > Building an ecosystem where developers can discover hackathons, find teammates, collaborate, join workshops, and connect with the tech community.
 
-🧠 **CandIQ**
+ **CandIQ**
 > AI-powered content moderation platform with image and text moderation pipelines.
 
-🌐 **Portfolio Website**
+ **Portfolio Website**
 > Modern developer portfolio showcasing projects, skills, and achievements.
 
 ---
@@ -172,6 +172,6 @@ repeat();
 
 ### *"Every bug is just another problem waiting to be understood."*
 
-⭐ Building products, one commit at a time.
+ Building products, one commit at a time.
 
 </div>
