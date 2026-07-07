@@ -20,7 +20,7 @@
 
 ## Currently Building
 
--  **HackMatch** — A platform connecting developers with hackathons, teammates, workshops, and tech communities.
+-  **candiq** — A platform where people share anonymous feedback securely, helping others grow with honest opinions.
 -  Exploring **System Design** & **Production-Grade Backend Development**
 -  Contributing to **Open Source**
 
